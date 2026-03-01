@@ -1,0 +1,10 @@
+build/
+*.exe
+*.obj
+*.o
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.vcxproj
+*.sln
+*.filters
